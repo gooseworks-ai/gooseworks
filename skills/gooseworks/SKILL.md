@@ -388,7 +388,7 @@ Brand Growth is a collection inside the normal skill catalog, not a command or i
 | Audience definition | `audience-research` |
 | Creator discovery and evaluation | `influencer-prospecting`, `creator-profile-teardown` |
 | Trends and outlier posts | `trend-discovery`, `outlier-post-finder` |
-| Social listening and product demand | `social-listening-brief`, `product-demand-research` |
+| Social listening report: how people see my brand and competitors, what is trending in my niche, what Reddit, TikTok, Instagram, YouTube or LinkedIn are saying; product demand | `social-listening-brief`, `product-demand-research` |
 | Long-form source material (calls, podcasts, videos) | `transcript-intelligence` |
 | Meta performance, policy, and landing-page match | `meta-ads-analyzer`, `meta-ad-policy-checker`, `ad-to-landing-page-auditor` |
 | Static ads | `goose-ads`, `remix-graphic-ad-from-reference` |

@@ -104,7 +104,10 @@ export const BRAND_GROWTH_ROUTES: BrandGrowthRoute[] = [
   { job: 'Audience definition', skills: ['audience-research'] },
   { job: 'Creator discovery and evaluation', skills: ['influencer-prospecting', 'creator-profile-teardown'] },
   { job: 'Trends and outlier posts', skills: ['trend-discovery', 'outlier-post-finder'] },
-  { job: 'Social listening and product demand', skills: ['social-listening-brief', 'product-demand-research'] },
+  {
+    job: 'Social listening report: how people see my brand and competitors, what is trending in my niche, what Reddit, TikTok, Instagram, YouTube or LinkedIn are saying; product demand',
+    skills: ['social-listening-brief', 'product-demand-research'],
+  },
   { job: 'Long-form source material (calls, podcasts, videos)', skills: ['transcript-intelligence'] },
   {
     job: 'Meta performance, policy, and landing-page match',
